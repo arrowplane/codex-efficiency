@@ -22,6 +22,8 @@ Cumulative input includes repeated context. Modeled credits do not establish sub
 Use Python 3.9 or newer. The package has zero runtime dependencies.
 
 ```sh
+git clone https://github.com/arrowplane/codex-efficiency.git
+cd codex-efficiency
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install .
