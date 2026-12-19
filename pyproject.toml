@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "codex-efficiency"
-version = "0.1.0rc3"
+version = "0.1.0"
 description = "Local Codex usage analysis and bounded job execution"
 readme = "README.md"
 requires-python = ">=3.9"

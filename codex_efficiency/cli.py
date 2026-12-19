@@ -65,7 +65,7 @@ def default_version():
     try:
         return version("codex-efficiency")
     except PackageNotFoundError:
-        return "0.1.0rc3"
+        return "0.1.0"
 
 
 def main(argv=None):

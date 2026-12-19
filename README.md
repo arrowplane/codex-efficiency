@@ -15,6 +15,8 @@ Seven high-input engineering threads recorded **2.56 billion cumulative input to
 
 Cumulative input includes repeated context. Modeled credits do not establish subscription consumption. Wait and repeat labels flag candidates for inspection, including useful work. The studies did not establish typical usage savings or faster jobs. [Research methods and measurements](docs/research.md)
 
+[Use the coordinated wait in Codex Desktop](#adopt-the-workflow-in-codex-desktop), including a copyable example that works without installing the toolkit.
+
 ## Install from a local checkout
 
 Use Python 3.9 or newer. The package has zero runtime dependencies.
@@ -68,6 +70,6 @@ Add the [example AGENTS.md](examples/AGENTS.md) to your project instructions and
 
 ## Platforms and privacy
 
-The runner targets macOS and Linux process groups. This candidate was exercised locally on macOS. The GitHub Actions workflow includes Linux, where the suite has yet to run. Native Windows can use the analyzer and log scanner in principle, pending a Windows test run. Use a POSIX environment such as WSL for the runner. There is no telemetry or network code in the toolkit. An explicitly launched command runs with your privileges, can use the network, and can write private data into its log. Keep the generated job directory out of version control.
+The runner targets macOS and Linux process groups. The test suite passed on macOS and in a local Linux arm64 container. The GitHub Actions workflow retains its macOS and Linux matrix for hosted checks. Native Windows can use the analyzer and log scanner in principle, pending a Windows test run. Use a POSIX environment such as WSL for the runner. There is no telemetry or network code in the toolkit. An explicitly launched command runs with your privileges, can use the network, and can write private data into its log. Keep the generated job directory out of version control.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for tests and reporting guidance. [MIT license](LICENSE).
