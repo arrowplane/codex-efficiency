@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-efficiency"
+version = "0.1.0rc3"
+description = "Local Codex usage analysis and bounded job execution"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+codex-efficiency = "codex_efficiency.cli:main"
+
+[tool.setuptools]
+packages = ["codex_efficiency"]
